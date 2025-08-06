@@ -1,6 +1,6 @@
 function calculateDiscount(price, customerType, isHoliday) {
   if (typeof price !== 'number' || price < 0) {
-      return "Invalid price";
+      return "Invalid price entry";
   }
   
   if (price < 5000) {

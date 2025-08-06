@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Light</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column;
+            padding: 5px;
+            border: 5px solid black;
+            display: inline-block;
+        }
+        .circle{
+            height: 40px;
+            width : 40px;
+            border-radius: 50%;
+            border : 1px solid black;
+        }
+        .red{
+            background-color: red;
+        }
+        .white{
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+  <div class = "container">
+    <div class = "circle red" id="one"></div>
+    <div class = "circle" id="two"></div>
+    <div class = "circle" id="three"></div>
+  </div>
+
+<script>
+    const topLight = document.getElementById('one');
+    
+  
+    setInterval(function() {
+        topLight.classList.toggle('red');
+        topLight.classList.toggle('white');
+    }, 2000); 
+</script>
+    
+</body>
+</html>
